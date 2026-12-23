@@ -2,6 +2,10 @@
 
 **[Try the demo](https://donalddlawrence.com/review-first-demo.html)** — Prioritizes simulated dashcam events for human review; the reviewer makes any coaching decision.
 
+![Review First demo screenshot: model ranks Event B first and Event A later; both have the same peak braking measurement.](docs/live-demo-screenshot-2026-12-22.jpg)
+
+*Live demo screenshot: simulated sensor traces; human reviewers make coaching and fault decisions.*
+
 Put the dashcam events most worth a reviewer's time at the top of the queue, and leave the call to the reviewer.
 
 ```
@@ -97,5 +101,3 @@ review_first/
 tests/          11 checks, including that the decision column stays blank
 docs/           the sample run
 ```
-
-<img width="1348" height="926" alt="clipboard" src="https://github.com/user-attachments/assets/1dccff19-cf74-4350-871b-63b4910379ce" />
